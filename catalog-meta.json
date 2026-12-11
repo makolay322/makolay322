@@ -1,0 +1,32 @@
+{
+  "Kolay-Android-Toolkit": [
+    {
+      "id": "toolkit",
+      "name": "Kolay Toolkit",
+      "package": "app.kolay",
+      "minSdk": 29,
+      "description": "Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more.",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ=="
+    }
+  ],
+  "Kolay-Fit": [
+    {
+      "id": "fit",
+      "name": "Kolay Fit",
+      "package": "app.kolay.fit",
+      "minSdk": 26,
+      "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYGxW1zSE/iIflhb9QjHm8vwqLWV8fyelRzf/D/1dlXUP6oSJJzvWxGQV6kJ7yfn0W8ho1fLEF/khE+bJJPnj9g=="
+    }
+  ],
+  "Kolay-Portal": [
+    {
+      "id": "portal",
+      "name": "Kolay Portal",
+      "package": "app.kolay.panel",
+      "minSdk": 24,
+      "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEE7ufcB37fGb/4xUzaF5V5ncpvZJKEmmJBOxqtYNlYTtBC4SKhRWl/2hdhfnRqRChZKzfTmBpDeJSkIpO/QWDUA=="
+    }
+  ]
+}

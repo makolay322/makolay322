@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "id": "fit",
+      "name": "Kolay Fit",
+      "package": "app.kolay.fit",
+      "repo": "makolay322/Kolay-Fit",
+      "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
+      "versionName": "1.1.1",
+      "versionCode": 4,
+      "manifestUrl": "https://github.com/makolay322/Kolay-Fit/releases/latest/download/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYGxW1zSE/iIflhb9QjHm8vwqLWV8fyelRzf/D/1dlXUP6oSJJzvWxGQV6kJ7yfn0W8ho1fLEF/khE+bJJPnj9g==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.1"
+    },
+    {
+      "id": "hub",
+      "name": "Kolay Hub",
+      "package": "io.github.makolay322.hub",
+      "repo": "makolay322/kolay-apps",
+      "description": "Installs and updates the Kolay apps from their verified GitHub releases.",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v1.0.0"
+    },
+    {
+      "id": "portal",
+      "name": "Kolay Portal",
+      "package": "app.kolay.panel",
+      "repo": "makolay322/Kolay-Portal",
+      "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
+      "versionName": "2.1",
+      "versionCode": 23,
+      "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEE7ufcB37fGb/4xUzaF5V5ncpvZJKEmmJBOxqtYNlYTtBC4SKhRWl/2hdhfnRqRChZKzfTmBpDeJSkIpO/QWDUA==",
+      "minSdk": 24,
+      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.1"
+    },
+    {
+      "id": "prayer",
+      "name": "Kolay Prayer",
+      "package": "io.github.makolay322.prayer",
+      "repo": "makolay322/kolay-apps",
+      "description": "Prayer times, Qibla and a daily hadith, fully offline.",
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/prayer-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v1.0.2"
+    },
+    {
+      "id": "qr",
+      "name": "Kolay QR",
+      "package": "io.github.makolay322.qr",
+      "repo": "makolay322/kolay-apps",
+      "description": "QR scanner and creator with safe link inspection and local-only history.",
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v1.0.2"
+    },
+    {
+      "id": "scan",
+      "name": "Kolay Scan",
+      "package": "io.github.makolay322.scan",
+      "repo": "makolay322/kolay-apps",
+      "description": "Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support.",
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v1.0.2"
+    },
+    {
+      "id": "toolkit",
+      "name": "Kolay Toolkit",
+      "package": "app.kolay",
+      "repo": "makolay322/Kolay-Android-Toolkit",
+      "description": "Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more.",
+      "versionName": "1.056",
+      "versionCode": 99,
+      "manifestUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/latest/download/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ==",
+      "minSdk": 29,
+      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v1.056"
+    }
+  ]
+}
