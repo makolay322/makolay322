@@ -21,12 +21,12 @@
       "package": "io.github.makolay322.hub",
       "repo": "makolay322/kolay-apps",
       "description": "Installs and updates the Kolay apps from their verified GitHub releases.",
-      "versionName": "2026.12.01",
-      "versionCode": 3,
+      "versionName": "2026.12.02",
+      "versionCode": 4,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.01",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.02",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png"
     },
     {

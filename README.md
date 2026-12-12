@@ -18,7 +18,7 @@
 | App | Android | Latest | Description |
 |---|---|---|---|
 | **[Kolay Fit](https://github.com/makolay322/Kolay-Fit)** | Android 8+ | [2026.12.01](https://github.com/makolay322/Kolay-Fit/releases/tag/v2026.12.01) | Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking. |
-| **[Kolay Hub](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.01](https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.01) | Installs and updates the Kolay apps from their verified GitHub releases. |
+| **[Kolay Hub](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.02](https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.02) | Installs and updates the Kolay apps from their verified GitHub releases. |
 | **[Kolay Portal](https://github.com/makolay322/Kolay-Portal)** | Android 7+ | [2026.12.01](https://github.com/makolay322/Kolay-Portal/releases/tag/v2026.12.01) | Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client. |
 | **[Kolay Prayer](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.01](https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.01) | Prayer times, Qibla and a daily hadith, fully offline. |
 | **[Kolay QR](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.01](https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.01) | QR scanner and creator with safe link inspection and local-only history. |
