@@ -8,6 +8,7 @@ App metadata (package, name, pinned update key) comes from `kolay-app.json` in t
 else from this repo's `catalog-meta.json`. Needs `gh` (authenticated) on PATH.
 """
 import base64
+import hashlib
 import json
 import re
 import subprocess
@@ -34,10 +35,15 @@ def gh(path, raw=False):
     return p.stdout if raw else json.loads(p.stdout)
 
 
-def fetch_json(url):
+def fetch_manifest(asset):
+    # The -latest URL is reused. Each upload gets a fresh asset ID.
+    url = asset["browser_download_url"] + "?asset=" + str(asset["id"])
     req = urllib.request.Request(url, headers={"User-Agent": "kolay-catalog"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read(256 * 1024))
+        raw = r.read(256 * 1024)
+    if asset.get("digest") and asset["digest"] != "sha256:" + hashlib.sha256(raw).hexdigest():
+        raise ValueError("manifest digest mismatch")
+    return json.loads(raw)
 
 
 def key_ok(b64):
@@ -135,7 +141,7 @@ def build_entry(repo, full, m):
     asset = next((a for a in rel["assets"] if a["name"] == "manifest.json"), None)
     if not asset:
         raise ValueError("release has no manifest.json")
-    mf = fetch_json(asset["browser_download_url"])
+    mf = fetch_manifest(asset)
     code, name = int(mf["versionCode"]), str(mf["versionName"])
     if code <= 0 or not name:
         raise ValueError("bad manifest version")
@@ -160,8 +166,13 @@ def build_entry(repo, full, m):
         "releaseUrl": release_url,
     }
     # Optional 512 px PNG kept in this repo; older Hub versions ignore the field.
-    if (ROOT / "assets" / "icons" / f"{m['id']}.png").is_file():
-        entry["icon"] = f"{ICON_BASE}/{m['id']}.png"
+    icon = ROOT / "assets" / "icons" / f"{m['id']}.png"
+    if icon.is_file():
+        url = f"{ICON_BASE}/{icon.name}"
+        if full == f"{OWNER}/kolay-apps":
+            # Hub keys its memory and disk caches by URL.
+            url += "?v=" + hashlib.sha256(icon.read_bytes()).hexdigest()[:12]
+        entry["icon"] = url
     return entry
 
 
@@ -173,8 +184,11 @@ def table(apps):
     for a in apps:
         android = ANDROID_NAMES.get(a["minSdk"], f"API {a['minSdk']}")
         repo_url = f"https://github.com/{a['repo']}"
+        image = ""
+        if a["repo"] == f"{OWNER}/kolay-apps" and a.get("icon"):
+            image = f'<img src="assets/icons/{a["id"]}.png" width="32" alt=""> '
         lines.append(
-            f"| **[{a['name']}]({repo_url})** | Android {android}+ | "
+            f"| {image}**[{a['name']}]({repo_url})** | Android {android}+ | "
             f"[{a['versionName']}]({a['releaseUrl']}) | {a['description']} |"
         )
     return "\n".join(lines)

@@ -5,15 +5,15 @@
       "id": "fit",
       "name": "Kolay Fit",
       "package": "app.kolay.fit",
-      "repo": "makolay322/Kolay-Fit",
+      "repo": "makolay322/kolay-apps",
       "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
-      "versionName": "2026.12.01",
-      "versionCode": 6,
-      "manifestUrl": "https://github.com/makolay322/Kolay-Fit/releases/latest/download/manifest.json",
+      "versionName": "2026.12.02",
+      "versionCode": 7,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/fit-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v2026.12.01",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/fit-v2026.12.02",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png?v=01be755e9c68"
     },
     {
       "id": "hub",
@@ -21,27 +21,27 @@
       "package": "io.github.makolay322.hub",
       "repo": "makolay322/kolay-apps",
       "description": "Installs and updates the Kolay apps from their verified GitHub releases.",
-      "versionName": "2026.12.02",
-      "versionCode": 4,
+      "versionName": "2026.12.03",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.02",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.03",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png?v=4ebee01e66f2"
     },
     {
       "id": "portal",
       "name": "Kolay Portal",
       "package": "app.kolay.panel",
-      "repo": "makolay322/Kolay-Portal",
+      "repo": "makolay322/kolay-apps",
       "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
-      "versionName": "2026.12.04",
-      "versionCode": 29,
-      "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
+      "versionName": "2026.12.06",
+      "versionCode": 31,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/portal-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2026.12.04",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/portal-v2026.12.06",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png?v=ff6bb8119e0e"
     },
     {
       "id": "prayer",
@@ -49,13 +49,13 @@
       "package": "io.github.makolay322.prayer",
       "repo": "makolay322/kolay-apps",
       "description": "Prayer times, Qibla and a daily hadith, fully offline.",
-      "versionName": "2026.12.01",
-      "versionCode": 4,
+      "versionName": "2026.12.02",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/prayer-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.01",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/prayer.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.02",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/prayer.png?v=adf13bec68a5"
     },
     {
       "id": "qr",
@@ -63,13 +63,13 @@
       "package": "io.github.makolay322.qr",
       "repo": "makolay322/kolay-apps",
       "description": "QR scanner and creator with safe link inspection and local-only history.",
-      "versionName": "2026.12.01",
-      "versionCode": 4,
+      "versionName": "2026.12.02",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.01",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.02",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png?v=9deeab808ee4"
     },
     {
       "id": "scan",
@@ -77,13 +77,13 @@
       "package": "io.github.makolay322.scan",
       "repo": "makolay322/kolay-apps",
       "description": "Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support.",
-      "versionName": "2026.12.01",
-      "versionCode": 4,
+      "versionName": "2026.12.02",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.01",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.02",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png?v=fbd401298ef3"
     },
     {
       "id": "toolkit",
