@@ -35,12 +35,12 @@
       "package": "app.kolay.panel",
       "repo": "makolay322/Kolay-Portal",
       "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
-      "versionName": "2026.12.01",
-      "versionCode": 26,
+      "versionName": "2026.12.02",
+      "versionCode": 27,
       "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2026.12.01",
+      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2026.12.02",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png"
     },
     {
