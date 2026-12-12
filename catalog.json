@@ -7,12 +7,12 @@
       "package": "app.kolay.fit",
       "repo": "makolay322/Kolay-Fit",
       "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
-      "versionName": "1.1.1",
-      "versionCode": 4,
+      "versionName": "1.1.2",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/Kolay-Fit/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.1"
+      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.2"
     },
     {
       "id": "hub",
@@ -33,12 +33,12 @@
       "package": "app.kolay.panel",
       "repo": "makolay322/Kolay-Portal",
       "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
-      "versionName": "2.1",
-      "versionCode": 23,
+      "versionName": "2.2",
+      "versionCode": 24,
       "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.1"
+      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.2"
     },
     {
       "id": "prayer",
