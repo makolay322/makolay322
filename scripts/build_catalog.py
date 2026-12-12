@@ -18,6 +18,7 @@ from pathlib import Path
 OWNER = "makolay322"
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = 1
+ICON_BASE = f"https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets/icons"
 PACKAGE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$")
 ID = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 ANDROID_NAMES = {24: "7", 26: "8", 27: "8.1", 28: "9", 29: "10", 30: "11", 31: "12", 33: "13", 34: "14", 35: "15", 36: "16"}
@@ -128,7 +129,7 @@ def build_entry(repo, full, m):
         tagged = gh(f"repos/{full}/releases/tags/{prefix}-v{name}")
         if tagged:
             release_url = tagged["html_url"]
-    return {
+    entry = {
         "id": m["id"],
         "name": m["name"],
         "package": m["package"],
@@ -141,6 +142,10 @@ def build_entry(repo, full, m):
         "minSdk": int(m.get("minSdk", 26)),
         "releaseUrl": release_url,
     }
+    # Optional 512 px PNG kept in this repo; older Hub versions ignore the field.
+    if (ROOT / "assets" / "icons" / f"{m['id']}.png").is_file():
+        entry["icon"] = f"{ICON_BASE}/{m['id']}.png"
+    return entry
 
 
 def table(apps):
