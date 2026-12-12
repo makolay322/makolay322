@@ -12,7 +12,8 @@
       "manifestUrl": "https://github.com/makolay322/Kolay-Fit/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.2"
+      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.2",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png"
     },
     {
       "id": "hub",
@@ -25,7 +26,8 @@
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v1.0.0"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v1.0.0",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png"
     },
     {
       "id": "portal",
@@ -38,7 +40,8 @@
       "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.2"
+      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.2",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png"
     },
     {
       "id": "prayer",
@@ -51,7 +54,8 @@
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/prayer-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v1.0.2"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v1.0.2",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/prayer.png"
     },
     {
       "id": "qr",
@@ -64,7 +68,8 @@
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v1.0.2"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v1.0.2",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png"
     },
     {
       "id": "scan",
@@ -77,7 +82,8 @@
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v1.0.2"
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v1.0.2",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png"
     },
     {
       "id": "toolkit",
@@ -90,7 +96,8 @@
       "manifestUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ==",
       "minSdk": 29,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v1.056"
+      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v1.056",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolkit.png"
     }
   ]
 }
