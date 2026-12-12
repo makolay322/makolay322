@@ -7,12 +7,12 @@
       "package": "app.kolay.fit",
       "repo": "makolay322/Kolay-Fit",
       "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
-      "versionName": "1.1.2",
-      "versionCode": 5,
+      "versionName": "2026.12.01",
+      "versionCode": 6,
       "manifestUrl": "https://github.com/makolay322/Kolay-Fit/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v1.1.2",
+      "releaseUrl": "https://github.com/makolay322/Kolay-Fit/releases/tag/v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png"
     },
     {
@@ -21,12 +21,12 @@
       "package": "io.github.makolay322.hub",
       "repo": "makolay322/kolay-apps",
       "description": "Installs and updates the Kolay apps from their verified GitHub releases.",
-      "versionName": "1.0.0",
-      "versionCode": 1,
+      "versionName": "2026.12.01",
+      "versionCode": 3,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v1.0.0",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png"
     },
     {
@@ -35,12 +35,12 @@
       "package": "app.kolay.panel",
       "repo": "makolay322/Kolay-Portal",
       "description": "Fullscreen WebWrapper for a personal home server dashboard, with an ntfy notification client.",
-      "versionName": "2.2",
-      "versionCode": 24,
+      "versionName": "2026.12.01",
+      "versionCode": 26,
       "manifestUrl": "https://github.com/makolay322/Kolay-Portal/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2.2",
+      "releaseUrl": "https://github.com/makolay322/Kolay-Portal/releases/tag/v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png"
     },
     {
@@ -49,12 +49,12 @@
       "package": "io.github.makolay322.prayer",
       "repo": "makolay322/kolay-apps",
       "description": "Prayer times, Qibla and a daily hadith, fully offline.",
-      "versionName": "1.0.2",
-      "versionCode": 3,
+      "versionName": "2026.12.01",
+      "versionCode": 4,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/prayer-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v1.0.2",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/prayer.png"
     },
     {
@@ -63,12 +63,12 @@
       "package": "io.github.makolay322.qr",
       "repo": "makolay322/kolay-apps",
       "description": "QR scanner and creator with safe link inspection and local-only history.",
-      "versionName": "1.0.2",
-      "versionCode": 3,
+      "versionName": "2026.12.01",
+      "versionCode": 4,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v1.0.2",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png"
     },
     {
@@ -77,12 +77,12 @@
       "package": "io.github.makolay322.scan",
       "repo": "makolay322/kolay-apps",
       "description": "Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support.",
-      "versionName": "1.0.2",
-      "versionCode": 3,
+      "versionName": "2026.12.01",
+      "versionCode": 4,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v1.0.2",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png"
     },
     {
@@ -91,12 +91,12 @@
       "package": "app.kolay",
       "repo": "makolay322/Kolay-Android-Toolkit",
       "description": "Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more.",
-      "versionName": "1.056",
-      "versionCode": 99,
+      "versionName": "2026.12.01",
+      "versionCode": 100,
       "manifestUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/latest/download/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ==",
       "minSdk": 29,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v1.056",
+      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v2026.12.01",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolkit.png"
     }
   ]
