@@ -88,12 +88,29 @@ def build():
                 apps.append(build_entry(repo, full, m))
             except Exception as e:  # keep the catalog usable when one repo is broken
                 notes.append(f"skip {full}/{m.get('id')}: {e}")
+    apps = dedupe(apps, notes)
     apps.sort(key=lambda a: a["id"])
     ids = [a["id"] for a in apps]
     pkgs = [a["package"] for a in apps]
     if len(set(ids)) != len(ids) or len(set(pkgs)) != len(pkgs):
         raise SystemExit("duplicate id or package in catalog")
     return {"schema": SCHEMA, "apps": apps}, notes
+
+
+def dedupe(apps, notes):
+    """An app can briefly live in two repos (e.g. moved into kolay-apps): keep the entry with the highest
+    versionCode, preferring the monorepo on a tie, so Hub never sees a lower versionCode than it already had."""
+    best = {}
+    for a in apps:
+        key = (a["versionCode"], a["repo"] == f"{OWNER}/kolay-apps")
+        cur = best.get(a["id"])
+        if cur is None or key > cur[0]:
+            if cur is not None:
+                notes.append(f"duplicate {a['id']}: using {a['repo']} over {cur[1]['repo']}")
+            best[a["id"]] = (key, a)
+        else:
+            notes.append(f"duplicate {a['id']}: using {cur[1]['repo']} over {a['repo']}")
+    return [v[1] for v in best.values()]
 
 
 def build_entry(repo, full, m):
