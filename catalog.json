@@ -2,6 +2,20 @@
   "schema": 1,
   "apps": [
     {
+      "id": "dosyalar",
+      "name": "Kolay Dosyalar",
+      "package": "io.github.makolay322.dosyalar",
+      "repo": "makolay322/kolay-apps",
+      "description": "File manager with local and SMB storage and media playback.",
+      "versionName": "2026.12.01",
+      "versionCode": 1,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/files-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/files-v2026.12.01",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/dosyalar.png?v=b71088717cd5"
+    },
+    {
       "id": "fit",
       "name": "Kolay Fit",
       "package": "app.kolay.fit",
@@ -16,17 +30,31 @@
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png?v=01be755e9c68"
     },
     {
+      "id": "haber",
+      "name": "Kolay Haber",
+      "package": "io.github.makolay322.haber",
+      "repo": "makolay322/kolay-apps",
+      "description": "RSS and Atom news reader.",
+      "versionName": "2026.12.01",
+      "versionCode": 1,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.01",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/haber.png?v=c80314473e49"
+    },
+    {
       "id": "hub",
       "name": "Kolay Hub",
       "package": "io.github.makolay322.hub",
       "repo": "makolay322/kolay-apps",
       "description": "Installs and updates the Kolay apps from their verified GitHub releases.",
-      "versionName": "2026.12.03",
-      "versionCode": 5,
+      "versionName": "2026.12.04",
+      "versionCode": 6,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/hub-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.03",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/hub-v2026.12.04",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/hub.png?v=4ebee01e66f2"
     },
     {
