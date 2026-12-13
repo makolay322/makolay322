@@ -25,7 +25,6 @@
 | <img src="assets/icons/prayer.png" width="32" alt=""> **[Kolay Prayer](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.02](https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.02) | Prayer times, Qibla and a daily hadith, fully offline. |
 | <img src="assets/icons/qr.png" width="32" alt=""> **[Kolay QR](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.02](https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.02) | QR scanner and creator with safe link inspection and local-only history. |
 | <img src="assets/icons/scan.png" width="32" alt=""> **[Kolay Scan](https://github.com/makolay322/kolay-apps)** | Android 8+ | [2026.12.02](https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.02) | Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support. |
-| **[Kolay Toolkit](https://github.com/makolay322/Kolay-Android-Toolkit)** | Android 10+ | [2026.12.01](https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v2026.12.01) | Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more. |
 <!-- APPS:END -->
 
 ## 🖥️ macOS

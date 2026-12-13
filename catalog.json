@@ -112,20 +112,6 @@
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.02",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png?v=fbd401298ef3"
-    },
-    {
-      "id": "toolkit",
-      "name": "Kolay Toolkit",
-      "package": "app.kolay",
-      "repo": "makolay322/Kolay-Android-Toolkit",
-      "description": "Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more.",
-      "versionName": "2026.12.01",
-      "versionCode": 100,
-      "manifestUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/latest/download/manifest.json",
-      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ==",
-      "minSdk": 29,
-      "releaseUrl": "https://github.com/makolay322/Kolay-Android-Toolkit/releases/tag/v2026.12.01",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolkit.png"
     }
   ]
 }
