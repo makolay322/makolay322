@@ -74,7 +74,8 @@ def app_meta(repo, fallback):
     raw = gh(f"repos/{OWNER}/{repo['name']}/contents/kolay-app.json", raw=True)
     if raw:
         return json.loads(raw).get("apps", [])
-    return fallback.get(repo["name"], [])
+    active = fallback.get("active", {}) if ("active" in fallback or "historical" in fallback) else fallback
+    return active.get(repo["name"], [])
 
 
 def build():
@@ -181,14 +182,18 @@ def table(apps):
         "| App | Android | Latest | Description |",
         "|---|---|---|---|",
     ]
-    for a in apps:
+    ordered = sorted(apps, key=lambda a: (0 if a["id"] == "hub" else 1, a["id"]))
+    for a in ordered:
         android = ANDROID_NAMES.get(a["minSdk"], f"API {a['minSdk']}")
-        repo_url = f"https://github.com/{a['repo']}"
+        if a["repo"] == f"{OWNER}/kolay-apps":
+            app_url = f"https://github.com/{a['repo']}/tree/main/apps/{a['id']}"
+        else:
+            app_url = f"https://github.com/{a['repo']}"
         image = ""
         if a["repo"] == f"{OWNER}/kolay-apps" and a.get("icon"):
             image = f'<img src="assets/icons/{a["id"]}.png" width="32" alt=""> '
         lines.append(
-            f"| {image}**[{a['name']}]({repo_url})** | Android {android}+ | "
+            f"| {image}**[{a['name']}]({app_url})** | Android {android}+ | "
             f"[{a['versionName']}]({a['releaseUrl']}) | {a['description']} |"
         )
     return "\n".join(lines)
