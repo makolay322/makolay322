@@ -1,14 +1,4 @@
 {
-  "Kolay-Android-Toolkit": [
-    {
-      "id": "toolkit",
-      "name": "Kolay Toolkit",
-      "package": "app.kolay",
-      "minSdk": 29,
-      "description": "Document scanner, offline OCR, PDF editor, files and Samba, media player, prayer times, Qibla, and more.",
-      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQZPGcGyvCzIR+FRxJbQNId/ga2Zx/EUB63tCpB9m5FsqMLYLPpDwxYjyJBmk2Jl4N6aYtLRHck0x3TV2AHbltQ=="
-    }
-  ],
   "Kolay-Fit": [
     {
       "id": "fit",
