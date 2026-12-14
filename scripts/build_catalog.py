@@ -81,6 +81,7 @@ def app_meta(repo, fallback):
 def build():
     fallback = json.loads((ROOT / "catalog-meta.json").read_text())
     apps, notes = [], []
+    archived = set(fallback.get("archived", []))  # app ids no longer offered, even if releases remain
     for repo in sorted(repos(), key=lambda r: r["name"].lower()):
         topics = set(repo.get("topics") or [])
         if repo["fork"] or repo["archived"] or "kolay-app" not in topics or "archived" in topics or "android" not in topics:
@@ -91,6 +92,8 @@ def build():
             notes.append(f"skip {full}: no app metadata")
             continue
         for m in metas:
+            if m.get("id") in archived:
+                continue
             try:
                 apps.append(build_entry(repo, full, m))
             except Exception as e:  # keep the catalog usable when one repo is broken

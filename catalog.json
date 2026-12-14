@@ -16,20 +16,6 @@
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/dosyalar.png?v=b71088717cd5"
     },
     {
-      "id": "fit",
-      "name": "Kolay Fit",
-      "package": "app.kolay.fit",
-      "repo": "makolay322/kolay-apps",
-      "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
-      "versionName": "2026.12.04",
-      "versionCode": 9,
-      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/fit-latest/manifest.json",
-      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
-      "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/fit-v2026.12.04",
-      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/fit.png?v=01be755e9c68"
-    },
-    {
       "id": "haber",
       "name": "Kolay Haber",
       "package": "io.github.makolay322.haber",

@@ -1,16 +1,7 @@
 {
   "active": {},
+  "archived": ["fit"],
   "historical": {
-    "Kolay-Fit": [
-      {
-        "id": "fit",
-        "name": "Kolay Fit",
-        "package": "app.kolay.fit",
-        "minSdk": 26,
-        "description": "Offline adaptive fitness app: workouts, progressive overload, calorie and weight tracking.",
-        "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ=="
-      }
-    ],
     "Kolay-Portal": [
       {
         "id": "portal",
