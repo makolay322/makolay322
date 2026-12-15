@@ -91,12 +91,12 @@
       "package": "io.github.makolay322.scan",
       "repo": "makolay322/kolay-apps",
       "description": "Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support.",
-      "versionName": "2026.12.05",
-      "versionCode": 8,
+      "versionName": "2026.12.06",
+      "versionCode": 9,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.05",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.06",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png?v=fbd401298ef3"
     }
   ]
