@@ -3,7 +3,7 @@
   "apps": [
     {
       "id": "dosyalar",
-      "name": "Kolay Dosyalar",
+      "name": "Kolay Files",
       "package": "io.github.makolay322.dosyalar",
       "repo": "makolay322/kolay-apps",
       "description": "File manager with local and SMB storage and media playback.",
@@ -17,7 +17,7 @@
     },
     {
       "id": "haber",
-      "name": "Kolay Haber",
+      "name": "Kolay News",
       "package": "io.github.makolay322.haber",
       "repo": "makolay322/kolay-apps",
       "description": "RSS and Atom news reader.",
