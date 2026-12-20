@@ -32,6 +32,7 @@ Install **[Kolay Hub](https://github.com/makolay322/kolay-apps/releases/download
 | <img src="assets/icons/prayer.png" width="32" alt=""> **[Kolay Prayer](https://github.com/makolay322/kolay-apps/tree/main/apps/prayer)** | Android 8+ | [2026.12.08](https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.08) | Prayer times, Qibla and a daily hadith, fully offline. |
 | <img src="assets/icons/qr.png" width="32" alt=""> **[Kolay QR](https://github.com/makolay322/kolay-apps/tree/main/apps/qr)** | Android 8+ | [2026.12.07](https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.07) | QR scanner and creator with safe link inspection and local-only history. |
 | <img src="assets/icons/scan.png" width="32" alt=""> **[Kolay Scan](https://github.com/makolay322/kolay-apps/tree/main/apps/scan)** | Android 8+ | [2026.12.08](https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.08) | Document scanner with on-device OCR, PDF tools and Wi-Fi scanner support. |
+| <img src="assets/icons/toolbox.png" width="32" alt=""> **[Toolbox](https://github.com/makolay322/kolay-apps/tree/main/apps/toolbox)** | Android 8+ | [2026.12.01](https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.01) | A growing set of phone tools; starts with an updater for apps installed outside Google Play. |
 <!-- APPS:END -->
 
 ## 🖥️ macOS

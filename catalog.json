@@ -84,6 +84,20 @@
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.08",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png?v=fbd401298ef3"
+    },
+    {
+      "id": "toolbox",
+      "name": "Toolbox",
+      "package": "io.github.makolay322.toolbox",
+      "repo": "makolay322/kolay-apps",
+      "description": "A growing set of phone tools; starts with an updater for apps installed outside Google Play.",
+      "versionName": "2026.12.01",
+      "versionCode": 1,
+      "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/toolbox-latest/manifest.json",
+      "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
+      "minSdk": 26,
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.01",
+      "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolbox.png?v=3436fb0016fd"
     }
   ]
 }
