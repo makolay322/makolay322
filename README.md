@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/makolay322/kolay-apps/releases/download/hub-latest/Kolay-Hub.apk"><b>⬇ Download Kolay Hub (APK)</b></a> ·
   <a href="https://github.com/makolay322/kolay-apps">Android Monorepo</a> ·
-  <a href="https://github.com/makolay322/kolay-eq-for-mac">Kolay EQ for Mac</a> ·
+  <a href="https://github.com/makolay322/kolay-mac">Mac Apps</a> ·
   <a href="https://github.com/makolay322/Kolay-for-Youtube">Kolay for YouTube</a>
 </p>
 
@@ -37,9 +37,18 @@ Install **[Kolay Hub](https://github.com/makolay322/kolay-apps/releases/download
 
 ## 🖥️ macOS
 
-| Project | Platform | Release | Description | Links |
-|---|---|---|---|---|
-| **[Kolay EQ for Mac](https://github.com/makolay322/kolay-eq-for-mac)** | macOS 14.4+ (EN/TR) | Build from source | Menu bar parametric equalizer applied only to the selected audio output via Core Audio process taps — no virtual driver or external dependencies. | [Install](https://github.com/makolay322/kolay-eq-for-mac#install) |
+Apple Silicon, macOS 14.4+, English/Turkish. The apps live in [`kolay-mac`](https://github.com/makolay322/kolay-mac), install with one command and update themselves from GitHub Releases.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/makolay322/kolay-mac/main/install.sh | sh
+```
+
+| App | Description |
+|---|---|
+| <img src="assets/icons/mac-display.png" width="32" alt=""> **[Kolay Display](https://github.com/makolay322/kolay-mac)** | Resolution, refresh rate and HiDPI switching; monitor brightness and volume over DDC with response curves; software volume for outputs without DDC. |
+| <img src="assets/icons/mac-mouse.png" width="32" alt=""> **[Kolay Mouse](https://github.com/makolay322/kolay-mac)** | Per-device, per-app and per-display mouse and trackpad settings: scrolling, pointer speed, button mappings and gestures. Based on LinearMouse. |
+| <img src="assets/icons/mac-snap.png" width="32" alt=""> **[Kolay Snap](https://github.com/makolay322/kolay-mac)** | Snaps the front window to the left half, right half or full screen with a shortcut. |
+| <img src="assets/icons/mac-eq.png" width="32" alt=""> **[Kolay EQ for Mac](https://github.com/makolay322/kolay-mac)** | Parametric equalizer applied only to the selected audio output via Core Audio process taps. |
 
 ## 🌐 Browser Extensions
 
