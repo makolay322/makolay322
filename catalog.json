@@ -20,13 +20,13 @@
       "name": "Kolay News",
       "package": "io.github.makolay322.haber",
       "repo": "makolay322/kolay-apps",
-      "description": "FreshRSS reader with offline caching and synchronized reading state.",
-      "versionName": "2026.12.09",
-      "versionCode": 9,
+      "description": "Standalone Turkish RSS and Atom reader with offline summaries and local reading history.",
+      "versionName": "2026.12.10",
+      "versionCode": 10,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.09",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.10",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/haber.png?v=c80314473e49"
     },
     {
