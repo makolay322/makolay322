@@ -61,7 +61,6 @@ curl -fsSL https://raw.githubusercontent.com/makolay322/kolay-mac/main/install.s
 | Repository | Status | Notes |
 |---|---|---|
 | **[Kolay-Android-Toolkit](https://github.com/makolay322/Kolay-Android-Toolkit)** | Retired & archived | Replaced by focused apps in [`kolay-apps`](https://github.com/makolay322/kolay-apps): **Kolay Scan**, **Kolay Dosyalar**, **Kolay Prayer**, **Kolay QR**, and **Kolay Haber**. |
-| **[Kolay-Fit](https://github.com/makolay322/Kolay-Fit)** | Archived | No longer developed; the [last release](https://github.com/makolay322/kolay-apps/releases/tag/fit-latest) stays available. |
 | **[Kolay-Portal](https://github.com/makolay322/Kolay-Portal)** | Archived | Continued in [`kolay-apps/apps/portal`](https://github.com/makolay322/kolay-apps/tree/main/apps/portal). |
 | **[Kolay-Antigravity](https://github.com/makolay322/Kolay-Antigravity)** | Archived | Historical WebView client for Antigravity Remote Control; final release [`v1.3.2`](https://github.com/makolay322/Kolay-Antigravity/releases/tag/v1.3.2). |
 
