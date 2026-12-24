@@ -48,7 +48,7 @@ curl -fsSL https://raw.githubusercontent.com/makolay322/kolay-mac/main/install.s
 | <img src="assets/icons/mac-display.png" width="32" alt=""> **[Kolay Display](https://github.com/makolay322/kolay-mac)** | Resolution, HiDPI and refresh rate; monitor brightness and volume over DDC with adjustable response curves; media keys; software volume for outputs without a volume control. |
 | <img src="assets/icons/mac-mouse.png" width="32" alt=""> **[Kolay Mouse](https://github.com/makolay322/kolay-mac)** | One profile per mouse: scrolling, pointer, side grid and buttons, with advanced options. Ports parts of LinearMouse. |
 | <img src="assets/icons/mac-snap.png" width="32" alt=""> **[Kolay Snap](https://github.com/makolay322/kolay-mac)** | Snaps the window left, right or to the full screen with a shortcut. |
-| <img src="assets/icons/mac-eq.png" width="32" alt=""> **[Kolay EQ for Mac](https://github.com/makolay322/kolay-mac)** | Parametric equalizer applied only to the selected audio output via Core Audio process taps. |
+| <img src="assets/icons/mac-eq.png" width="32" alt=""> **[Kolay EQ](https://github.com/makolay322/kolay-mac)** | Parametric equalizer applied only to the selected audio output via Core Audio process taps. |
 
 ## 🌐 Browser Extensions
 
@@ -60,7 +60,7 @@ curl -fsSL https://raw.githubusercontent.com/makolay322/kolay-mac/main/install.s
 
 | Repository | Status | Notes |
 |---|---|---|
-| **[Kolay-Android-Toolkit](https://github.com/makolay322/Kolay-Android-Toolkit)** | Retired & archived | Replaced by focused apps in [`kolay-apps`](https://github.com/makolay322/kolay-apps): **Kolay Scan**, **Kolay Dosyalar**, **Kolay Prayer**, **Kolay QR**, and **Kolay Haber**. |
+| **[Kolay-Android-Toolkit](https://github.com/makolay322/Kolay-Android-Toolkit)** | Retired & archived | Replaced by focused apps in [`kolay-apps`](https://github.com/makolay322/kolay-apps): **Kolay Scan**, **Kolay Files**, **Kolay Prayer**, **Kolay QR**, and **Kolay News**. |
 | **[Kolay-Portal](https://github.com/makolay322/Kolay-Portal)** | Archived | Continued in [`kolay-apps/apps/portal`](https://github.com/makolay322/kolay-apps/tree/main/apps/portal). |
 | **[Kolay-Antigravity](https://github.com/makolay322/Kolay-Antigravity)** | Archived | Historical WebView client for Antigravity Remote Control; final release [`v1.3.2`](https://github.com/makolay322/Kolay-Antigravity/releases/tag/v1.3.2). |
 
