@@ -13,7 +13,6 @@
   <a href="https://github.com/makolay322/kolay-apps#apps"><b>⬇ Android APKs</b></a> ·
   <a href="https://github.com/makolay322/kolay-apps">Android Monorepo</a> ·
   <a href="https://github.com/makolay322/kolay-mac">Mac Apps</a> ·
-  <a href="https://github.com/makolay322/bayu">Bayu</a> ·
   <a href="https://github.com/makolay322/Kolay-for-Youtube">Kolay for YouTube</a>
 </p>
 
@@ -36,15 +35,6 @@ Seven Android apps in [`kolay-apps`](https://github.com/makolay322/kolay-apps). 
 | <img src="assets/icons/toolbox.png" width="32" alt=""> **[Kolay Toolbox](https://github.com/makolay322/kolay-apps/tree/main/apps/toolbox)** | Android 8+ | [2026.12.04](https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.04) | A growing set of phone tools; starts with an updater for apps installed outside Google Play. |
 <!-- APPS:END -->
 
-## 🌱 Bayu
-
-Two more private-by-design, offline Android apps in [`bayu`](https://github.com/makolay322/bayu), with the same signed self-update and two themes.
-
-| App | Description | Download |
-|---|---|---|
-| <img src="assets/icons/bayu-fit.png" width="32" alt=""> **[Fit](https://github.com/makolay322/bayu/tree/main/apps/fit)** | Offline adaptive fitness: workouts, progressive overload, calories and weight. | [Latest APK](https://github.com/makolay322/bayu/releases/download/fit-latest/Bayu-Fit.apk) |
-| <img src="assets/icons/bayu-lifetracker.png" width="32" alt=""> **[Life Tracker](https://github.com/makolay322/bayu/tree/main/apps/lifetracker)** | Offline habits, planner, journal and library, with optional Google Drive sync. | [Latest APK](https://github.com/makolay322/bayu/releases/download/lifetracker-latest/Bayu-Life-Tracker.apk) |
-
 ## 🖥️ macOS
 
 Apple Silicon, macOS 14.4+, English/Turkish. The apps live in [`kolay-mac`](https://github.com/makolay322/kolay-mac), install with one command and update themselves from GitHub Releases.
@@ -66,14 +56,11 @@ curl -fsSL https://raw.githubusercontent.com/makolay322/kolay-mac/main/install.s
 |---|---|---|---|---|
 | **[Kolay for YouTube](https://github.com/makolay322/Kolay-for-Youtube)** | Chrome · Edge · Brave · Opera · Vivaldi · Firefox 140+ | [![Kolay for YouTube](https://img.shields.io/github/v/release/makolay322/Kolay-for-Youtube?label=&color=EF4444)](https://github.com/makolay322/Kolay-for-Youtube/releases/latest) | Manifest V3 extension that declutters YouTube, adds site-wide video speed hotkeys, and provides one-click Gemini summaries. | [Website](https://makolay322.github.io/Kolay-for-Youtube/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kolay-for-youtube/jlbgeidkdbpnbpimklbcgdblidlbgiff) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/kolay-for-youtube/) · [Releases](https://github.com/makolay322/Kolay-for-Youtube/releases/latest) |
 
-## 📦 Moved & Archived Repositories
-
-| Repository | Status | Notes |
-|---|---|---|
-| **[Kolay-Android-Toolkit](https://github.com/makolay322/Kolay-Android-Toolkit)** | Retired & archived | Replaced by focused apps in [`kolay-apps`](https://github.com/makolay322/kolay-apps): **Kolay Scan**, **Kolay Files**, **Kolay Prayer**, **Kolay QR**, and **Kolay News**. |
-| **[kolay-eq-for-mac](https://github.com/makolay322/kolay-eq-for-mac)** | Moved | Continued as **Kolay EQ** in [`kolay-mac`](https://github.com/makolay322/kolay-mac). |
-| **[Kolay-Portal](https://github.com/makolay322/Kolay-Portal)** | Archived | Continued in [`kolay-apps/apps/portal`](https://github.com/makolay322/kolay-apps/tree/main/apps/portal). |
-| **[Kolay-Antigravity](https://github.com/makolay322/Kolay-Antigravity)** | Archived | Historical WebView client for Antigravity Remote Control; final release [`v1.3.2`](https://github.com/makolay322/Kolay-Antigravity/releases/tag/v1.3.2). |
+<details>
+<summary>📦 Moved &amp; archived repositories</summary>
+<br>
+<sub><a href="https://github.com/makolay322/bayu">bayu</a> (Fit, Life Tracker) · <a href="https://github.com/makolay322/Kolay-Android-Toolkit">Kolay-Android-Toolkit</a> → <a href="https://github.com/makolay322/kolay-apps">kolay-apps</a> · <a href="https://github.com/makolay322/Kolay-Portal">Kolay-Portal</a> → <a href="https://github.com/makolay322/kolay-apps/tree/main/apps/portal">kolay-apps/portal</a> · <a href="https://github.com/makolay322/kolay-eq-for-mac">kolay-eq-for-mac</a> → <a href="https://github.com/makolay322/kolay-mac">kolay-mac</a> · <a href="https://github.com/makolay322/Kolay-Antigravity">Kolay-Antigravity</a></sub>
+</details>
 
 ---
 
