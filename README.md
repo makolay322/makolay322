@@ -42,8 +42,8 @@ Two more private-by-design, offline Android apps in [`bayu`](https://github.com/
 
 | App | Description | Download |
 |---|---|---|
-| <img src="assets/icons/bayu-fit.png" width="32" alt=""> **[Fit](https://github.com/makolay322/bayu/tree/main/apps/fit)** | Offline adaptive fitness: workouts, progressive overload, calories and weight. | [Latest APK](https://github.com/makolay322/bayu/releases/tag/fit-latest) |
-| <img src="assets/icons/bayu-lifetracker.png" width="32" alt=""> **[Life Tracker](https://github.com/makolay322/bayu/tree/main/apps/lifetracker)** | Offline habits, planner, journal and library, with optional Google Drive sync. | [Latest APK](https://github.com/makolay322/bayu/releases/tag/lifetracker-latest) |
+| <img src="assets/icons/bayu-fit.png" width="32" alt=""> **[Fit](https://github.com/makolay322/bayu/tree/main/apps/fit)** | Offline adaptive fitness: workouts, progressive overload, calories and weight. | [Latest APK](https://github.com/makolay322/bayu/releases/download/fit-latest/Bayu-Fit.apk) |
+| <img src="assets/icons/bayu-lifetracker.png" width="32" alt=""> **[Life Tracker](https://github.com/makolay322/bayu/tree/main/apps/lifetracker)** | Offline habits, planner, journal and library, with optional Google Drive sync. | [Latest APK](https://github.com/makolay322/bayu/releases/download/lifetracker-latest/Bayu-Life-Tracker.apk) |
 
 ## 🖥️ macOS
 
