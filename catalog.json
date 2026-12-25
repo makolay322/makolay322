@@ -13,6 +13,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/files-v2026.12.10",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/files-v2026.12.10/Kolay-Dosyalar.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/dosyalar.png?v=b71088717cd5"
     },
     {
@@ -27,6 +28,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.12",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-v2026.12.12/Kolay-Haber.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/haber.png?v=c80314473e49"
     },
     {
@@ -41,6 +43,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 24,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/portal-v2026.12.13",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/portal-v2026.12.13/Kolay-Portal.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/portal.png?v=ff6bb8119e0e"
     },
     {
@@ -55,6 +58,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/prayer-v2026.12.09",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/prayer-v2026.12.09/Kolay-Prayer.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/prayer.png?v=adf13bec68a5"
     },
     {
@@ -69,6 +73,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.08",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-v2026.12.08/Kolay-QR.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png?v=9deeab808ee4"
     },
     {
@@ -83,6 +88,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/scan-v2026.12.09",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/scan-v2026.12.09/Kolay-Scan.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/scan.png?v=fbd401298ef3"
     },
     {
@@ -97,6 +103,7 @@
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
       "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.04",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/toolbox-v2026.12.04/Toolbox.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolbox.png?v=3436fb0016fd"
     }
   ]

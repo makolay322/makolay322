@@ -168,6 +168,7 @@ def build_entry(repo, full, m):
         "pubkey": key,
         "minSdk": int(m.get("minSdk", 26)),
         "releaseUrl": release_url,
+        "apkUrl": mf["url"],
     }
     # Optional 512 px PNG kept in this repo; older Hub versions ignore the field.
     icon = ROOT / "assets" / "icons" / f"{m['id']}.png"
@@ -182,8 +183,8 @@ def build_entry(repo, full, m):
 
 def table(apps):
     lines = [
-        "| App | Android | Latest | Description |",
-        "|---|---|---|---|",
+        "| App | What it does | Download |",
+        "|---|---|---|",
     ]
     ordered = sorted(apps, key=lambda a: (0 if a["id"] == "hub" else 1, a["id"]))
     for a in ordered:
@@ -196,8 +197,8 @@ def table(apps):
         if a["repo"] == f"{OWNER}/kolay-apps" and a.get("icon"):
             image = f'<img src="assets/icons/{a["id"]}.png" width="32" alt=""> '
         lines.append(
-            f"| {image}**[{a['name']}]({app_url})** | Android {android}+ | "
-            f"[{a['versionName']}]({a['releaseUrl']}) | {a['description']} |"
+            f"| {image}**[{a['name']}]({app_url})** | {a['description']} | "
+            f"[⬇ APK]({a['apkUrl']}) {a['versionName']}, Android {android}+ |"
         )
     return "\n".join(lines)
 
