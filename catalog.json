@@ -7,13 +7,13 @@
       "package": "io.github.makolay322.dosyalar",
       "repo": "makolay322/kolay-apps",
       "description": "File manager with local and SMB storage and media playback.",
-      "versionName": "2026.12.10",
-      "versionCode": 10,
+      "versionName": "2026.12.11",
+      "versionCode": 11,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/files-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/files-v2026.12.10",
-      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/files-v2026.12.10/Kolay-Dosyalar.apk",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/files-v2026.12.11",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/files-v2026.12.11/Kolay-Dosyalar.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/dosyalar.png?v=b71088717cd5"
     },
     {
@@ -22,13 +22,13 @@
       "package": "io.github.makolay322.haber",
       "repo": "makolay322/kolay-apps",
       "description": "Standalone Turkish RSS and Atom reader with offline summaries and local reading history.",
-      "versionName": "2026.12.12",
-      "versionCode": 12,
+      "versionName": "2026.12.13",
+      "versionCode": 13,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.12",
-      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-v2026.12.12/Kolay-Haber.apk",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/haber-v2026.12.13",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/haber-v2026.12.13/Kolay-Haber.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/haber.png?v=c80314473e49"
     },
     {
@@ -97,13 +97,13 @@
       "package": "io.github.makolay322.toolbox",
       "repo": "makolay322/kolay-apps",
       "description": "A growing set of phone tools; starts with an updater for apps installed outside Google Play.",
-      "versionName": "2026.12.04",
-      "versionCode": 4,
+      "versionName": "2026.12.05",
+      "versionCode": 5,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/toolbox-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.04",
-      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/toolbox-v2026.12.04/Toolbox.apk",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/toolbox-v2026.12.05",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/toolbox-v2026.12.05/Toolbox.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/toolbox.png?v=3436fb0016fd"
     }
   ]
