@@ -67,13 +67,13 @@
       "package": "io.github.makolay322.qr",
       "repo": "makolay322/kolay-apps",
       "description": "QR scanner and creator with safe link inspection and local-only history.",
-      "versionName": "2026.12.10",
-      "versionCode": 13,
+      "versionName": "2026.12.11",
+      "versionCode": 14,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.10",
-      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-v2026.12.10/Kolay-QR.apk",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/qr-v2026.12.11",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/qr-v2026.12.11/Kolay-QR.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/qr.png?v=9deeab808ee4"
     },
     {
