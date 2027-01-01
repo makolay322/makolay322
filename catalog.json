@@ -37,13 +37,13 @@
       "package": "io.github.makolay322.link",
       "repo": "makolay322/kolay-apps",
       "description": "Share clipboard text, files and selected phone notifications with a paired computer.",
-      "versionName": "2027.01.01",
-      "versionCode": 2,
+      "versionName": "2027.01.02",
+      "versionCode": 3,
       "manifestUrl": "https://github.com/makolay322/kolay-apps/releases/download/link-latest/manifest.json",
       "pubkey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU4d22S2kN5xt+adxdFnylAD7gZk/RdusZ2xthEIndt/31Ui4OKtFlt+kqxpNWZiSd4X6DRmdnEnhBE9iKbNguQ==",
       "minSdk": 26,
-      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/link-v2027.01.01",
-      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/link-v2027.01.01/Kolay-Link.apk",
+      "releaseUrl": "https://github.com/makolay322/kolay-apps/releases/tag/link-v2027.01.02",
+      "apkUrl": "https://github.com/makolay322/kolay-apps/releases/download/link-v2027.01.02/Kolay-Link.apk",
       "icon": "https://raw.githubusercontent.com/makolay322/makolay322/main/assets/icons/link.png?v=c5bf7cfc3865"
     },
     {
