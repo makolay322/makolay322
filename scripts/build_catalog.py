@@ -183,8 +183,8 @@ def build_entry(repo, full, m):
 
 def table(apps):
     lines = [
-        "| App | What it does | Download |",
-        "|---|---|---|",
+        "| App and download | What it does |",
+        "|---|---|",
     ]
     ordered = sorted(apps, key=lambda a: (0 if a["id"] == "hub" else 1, a["id"]))
     for a in ordered:
@@ -197,8 +197,8 @@ def table(apps):
         if a["repo"] == f"{OWNER}/kolay-apps" and a.get("icon"):
             image = f'<img src="assets/icons/{a["id"]}.png" width="32" alt=""> '
         lines.append(
-            f"| {image}**[{a['name']}]({app_url})** | {a['description']} | "
-            f"[⬇ APK]({a['apkUrl']}) {a['versionName']}, Android {android}+ |"
+            f"| {image}**[{a['name']}]({app_url})**<br>[**⬇ APK**]({a['apkUrl']}) | "
+            f"{a['description']} {a['versionName']}, Android {android}+ |"
         )
     return "\n".join(lines)
 
